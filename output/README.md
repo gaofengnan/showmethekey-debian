@@ -2,6 +2,8 @@
 
 # Show Me The Key
 
+> Fork of [dariogriffo/showmethekey-debian](https://github.com/dariogriffo/showmethekey-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 **Show keys you typed on screen.**
 
 </div>

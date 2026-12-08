@@ -69,9 +69,9 @@ if [ "$MESON_VERSION" != "$showmethekey_VERSION" ]; then
     exit 1
 fi
 
-# One package for every suite, versioned <ver>-<build>~griffo: the ~ keeps it
+# One package for every suite, versioned <ver>-<build>~gaofn: the ~ keeps it
 # below a distro's own build of the same version.
-FULL_VERSION="$showmethekey_VERSION-${BUILD_VERSION}~griffo_${ARCH}"
+FULL_VERSION="$showmethekey_VERSION-${BUILD_VERSION}~gaofn_${ARCH}"
 echo "🚀 Building showmethekey $FULL_VERSION"
 
 if ! docker build . -t "showmethekey-$ARCH" \

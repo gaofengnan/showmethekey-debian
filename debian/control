@@ -1,7 +1,7 @@
 Source: showmethekey
 Section: utils
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Build-Depends: debhelper-compat (= 13), meson, ninja-build, pkgconf | pkg-config, gettext,
  libglib2.0-dev-bin, libgtk-4-bin, libgtk-4-dev, libadwaita-1-dev (>= 1.5~beta),
  libinput-dev, libevdev-dev, libudev-dev, libjson-glib-dev, libxkbcommon-dev,

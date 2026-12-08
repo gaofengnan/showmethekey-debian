@@ -1,10 +1,10 @@
 Source: showmethekey
 Section: utils
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://showmethekey.alynx.one/
 Package: showmethekey
-Version: showmethekey_VERSION-BUILD_VERSION~griffo
+Version: showmethekey_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: SHOWMETHEKEY_DEPENDS
 Description: show the keys you type on screen, on Wayland and X11
